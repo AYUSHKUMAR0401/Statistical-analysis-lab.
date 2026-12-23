@@ -9,7 +9,7 @@ mean = grades.mean()
 median = grades.median()
 #1. Histogram
 plt.figure(figsize=(8,5))
-sns.histplot(grades, bins=15, kde=True)
+sns.histplot(x=grades, bins=15, kde=True)
 
 plt.title("Distribution of Final Grades")
 plt.xlabel("Final Grades")
